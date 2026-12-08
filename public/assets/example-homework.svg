@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560" width="420" height="560" fill="none">
+  <rect width="420" height="560" rx="8" fill="#FFFFFF" stroke="#D6D0C4" stroke-width="2"/>
+  <line x1="56" y1="24" x2="56" y2="536" stroke="#F0A6A6" stroke-width="1.5"/>
+  <g stroke="#DCE4F2" stroke-width="1">
+    <line x1="20" y1="72" x2="400" y2="72"/>
+    <line x1="20" y1="108" x2="400" y2="108"/>
+    <line x1="20" y1="144" x2="400" y2="144"/>
+    <line x1="20" y1="180" x2="400" y2="180"/>
+    <line x1="20" y1="216" x2="400" y2="216"/>
+    <line x1="20" y1="252" x2="400" y2="252"/>
+    <line x1="20" y1="288" x2="400" y2="288"/>
+    <line x1="20" y1="324" x2="400" y2="324"/>
+    <line x1="20" y1="360" x2="400" y2="360"/>
+    <line x1="20" y1="396" x2="400" y2="396"/>
+    <line x1="20" y1="432" x2="400" y2="432"/>
+    <line x1="20" y1="468" x2="400" y2="468"/>
+    <line x1="20" y1="504" x2="400" y2="504"/>
+  </g>
+  <text x="68" y="64" font-family="Georgia, serif" font-style="italic" font-size="16" fill="#1C1A17">Physics Homework: Speed &amp; Acceleration</text>
+  <text x="68" y="100" font-family="Georgia, serif" font-style="italic" font-size="14" fill="#25231F">1. Cyclist travels 12 km in 40 minutes.</text>
+  <text x="68" y="136" font-family="Georgia, serif" font-style="italic" font-size="14" fill="#25231F">v = d / t = 12,000 m / 2400 s = 5 m/s</text>
+  <line x1="264" y1="141" x2="318" y2="141" stroke="#1E40AF" stroke-width="1.5"/>
+  <rect x="68" y="164" width="290" height="86" stroke="#475569" stroke-width="1.2" fill="none"/>
+  <line x1="68" y1="194" x2="358" y2="194" stroke="#475569" stroke-width="1"/>
+  <line x1="150" y1="164" x2="150" y2="250" stroke="#475569" stroke-width="1"/>
+  <line x1="220" y1="164" x2="220" y2="250" stroke="#475569" stroke-width="1"/>
+  <line x1="290" y1="164" x2="290" y2="250" stroke="#475569" stroke-width="1"/>
+  <text x="80" y="184" font-family="Georgia, serif" font-style="italic" font-size="13" fill="#1C1A17">t (s)</text>
+  <text x="176" y="184" font-family="Georgia, serif" font-style="italic" font-size="13" fill="#1C1A17">0</text>
+  <text x="246" y="184" font-family="Georgia, serif" font-style="italic" font-size="13" fill="#1C1A17">1</text>
+  <text x="316" y="184" font-family="Georgia, serif" font-style="italic" font-size="13" fill="#1C1A17">2</text>
+  <text x="80" y="226" font-family="Georgia, serif" font-style="italic" font-size="13" fill="#1C1A17">v (m/s)</text>
+  <text x="172" y="226" font-family="Georgia, serif" font-style="italic" font-size="13" fill="#1C1A17">10</text>
+  <text x="242" y="226" font-family="Georgia, serif" font-style="italic" font-size="13" fill="#1C1A17">14</text>
+  <text x="312" y="226" font-family="Georgia, serif" font-style="italic" font-size="13" fill="#1C1A17">18</text>
+  <text x="68" y="280" font-family="Georgia, serif" font-style="italic" font-size="14" fill="#25231F">Acceleration: a = (30 - 10) / 5 = 4 m/s^2</text>
+  <text x="68" y="316" font-family="Georgia, serif" font-style="italic" font-size="14" fill="#25231F">Distance: s = ut + 1/2 a t^2 = 100 m</text>
+  <text x="68" y="352" font-family="Georgia, serif" font-style="italic" font-size="14" fill="#57524A">[SAMPLE SHEET - REPLACE WITH OWN ASSET]</text>
+</svg>
